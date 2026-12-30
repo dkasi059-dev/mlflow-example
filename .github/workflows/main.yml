@@ -15,7 +15,6 @@ env:
   L1_RATIO: 0.5
   RANDOM_STATE: 42
   MLFLOW_ALLOW_FILE_STORE: true
-  MLFLOW_TRACKING_URI: sqlite:///mlflow.db
 
 jobs:
   build:
